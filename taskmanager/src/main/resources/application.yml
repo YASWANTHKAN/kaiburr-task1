@@ -1,0 +1,7 @@
+spring:
+  data:
+    mongodb:
+      uri: mongodb+srv://YaswanthKancharla:8309974334Abhi@cluster0.jm7dwih.mongodb.net/taskmanager?retryWrites=true&w=majority&appName=Cluster0
+
+server:
+  port: 8080
